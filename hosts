@@ -1,0 +1,88 @@
+# Copyright (c) 1993-2009 Microsoft Corp.
+#
+# This is a sample HOSTS file used by Microsoft TCP/IP for Windows.
+#
+# This file contains the mappings of IP addresses to host names. Each
+# entry should be kept on an individual line. The IP address should
+# be placed in the first column followed by the corresponding host name.
+# The IP address and the host name should be separated by at least one
+# space.
+#
+# Additionally, comments (such as these) may be inserted on individual
+# lines or following the machine name denoted by a '#' symbol.
+#
+# For example:
+#
+#      102.54.94.97     rhino.acme.com          # source server
+#       38.25.63.10     x.acme.com              # x client host
+
+# localhost name resolution is handled within DNS itself.
+#	127.0.0.1       localhost
+#	::1             localhost
+
+	127.0.0.1       www.youtube.com
+	127.0.0.1       www.facebook.com
+	127.0.0.1       www.ytmp3.cc
+	127.0.0.1      	www.twitter.com
+	127.0.0.1       www.gogoanime1.com
+	127.0.0.1       www.kissanime.ru
+	127.0.0.1	www.animelon.com
+	127.0.0.1       facebook.com
+	127.0.0.1       youtube.com
+	127.0.0.1       www.facebook.com.ph
+	127.0.0.1       www.free.facebook.com.
+	127.0.0.1       www.youtube.com.ph
+	127.0.0.1       web.skype.com
+	127.0.0.1       eu0.proxysite.com
+	127.0.0.1       eu0.proxysite.com
+	127.0.0.1       unblockyoutube.video
+	127.0.0.1       my-proxy.com
+	127.0.0.1       proxy-youtube.com
+	127.0.0.1       proxy-site.net
+	127.0.0.1       unblockvideos.com
+	127.0.0.1       spysurfing.com
+	127.0.0.1       ocaspro.com
+	127.0.0.1       proxybrowsing.com
+	127.0.0.1       pxaa.com
+	127.0.0.1       bypasser.us
+	127.0.0.1       boomproxy.com
+	127.0.0.1       myunblocksites.com
+	127.0.0.1       publicproxy.org
+	127.0.0.1       vectroproxy.com
+	127.0.0.1       videounblocker.net
+	127.0.0.1       proxymesh.com
+	127.0.0.1       aniscartujo.com
+	127.0.0.1       proxyfor.eu
+	127.0.0.1       yxorproxy.com
+	127.0.0.1       serverfriend.altervista.org
+	127.0.0.1	ph.yahoo.com
+	127.0.0.1       bing.com
+	127.0.0.1       duckduckgo.com
+	127.0.0.1       ecosia.org
+	127.0.0.1	yahoo.com
+	127.0.0.1	ymail.com
+	127.0.0.1	ecosia.org
+	127.0.0.1	duckduckgo.com
+	127.0.0.1	bing.com
+	127.0.0.1	ph.yahoo.com
+	127.0.0.1	www.gamer.com.ph
+	127.0.0.1 	www.netflix.com/ph
+	127.0.0.1 	www.netflix.com
+	127.0.0.1	www.spotify.com/ph
+	127.0.0.1	www.spotify.com
+	127.0.0.1	www.tiktok.com
+	127.0.0.1	www.messenger.com
+	127.0.0.1	www.instagram.com
+	127.0.0.1	nordvpn.com
+	127.0.0.1	www.opera.com
+	127.0.0.1	www.clipconverter.cc
+	127.0.0.1	www.123moviesfree.net
+	127.0.0.1	wwww.pinterest.com
+	127.0.0.1	wwww.pinterest.ph
+	127.0.0.1	wwww.jango.com
+	127.0.0.1	wwww.pinterest.com
+	127.0.0.1	www.gmail.com
+	127.0.0.1	www.googledrive.com
+	127.0.0.1	www.wikipedia.org
+	127.0.0.1	www.reddit.com
+	127.0.0.1	soap2day.to
